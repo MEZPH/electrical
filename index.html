@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تسجيل الروشتات</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1><span class="icon">⚡</span> تعاقد كهرباء</h1>
+        <div id="main-menu">
+            <button id="add-prescription-btn"><span class="icon">➕</span> تسجيل روشتة</button>
+            <button id="view-prescriptions-btn"><span class="icon">🔍</span> الاستعلام عن روشتات</button>
+                <button onclick="exportPrescriptions()"><span class="icon">📤</span> تصدير البيانات</button>
+        </div>
+        <div id="form-section" style="display:none;"></div>
+        <div id="list-section" style="display:none;"></div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
